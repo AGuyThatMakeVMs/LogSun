@@ -1,0 +1,7 @@
+name = "logsun"
+compatibility_date = "2026-12-30"
+pages_build_output_dir = "."
+[[d1_databases]]
+binding = "DB"
+database_name = "logsun"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
